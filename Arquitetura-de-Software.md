@@ -1,6 +1,6 @@
 <h1 align="center"> ChegaJá </h1>
 
-## Visão geral:
+## Visão geral: 
 > :construction: Projeto em construção :construction:
 
 ## Detalhamento dos módulos: 
@@ -20,7 +20,7 @@ Para implementação do projeto, iremos utilizar as seguintes tecnologias:
 | API            |            |           |
 | Banco de Dados |            |           |
 
-Além, disso usaremos outros recursos de desenvolvimento:
+Além disso, usaremos outros recursos de desenvolvimento:
 
 |                    |    Recurso   |
 |--------------------|:------------:|
