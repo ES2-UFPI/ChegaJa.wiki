@@ -8,8 +8,10 @@
 | [Hellow World](###Hello-World)                                              |
 
 ##Preparação do Ambiente de Trabalho
-
+> :construction: Projeto em construção :construction:
 ## Exemplos
+> :construction: Projeto em construção :construction:
+
 ### Hello World
 ### Exemplo de Persistência
 ### Comunicação com Servidor
