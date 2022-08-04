@@ -34,7 +34,8 @@ A camada de dados compreende a tecnologia de banco de dados reponsável por arma
 ## Diagrama de implantação 
 A implantação do projeto é dividida em três partes (**Cliente**, **API** e **Banco de Dados**), como podemos ver na imagem abaixo:
 
-<h3>![](https://i.imgur.com/Dv0MCcp.png)</h3>
+<img src="https://i.imgur.com/Dv0MCcp.png" width="500" height="600">
+![](https://i.imgur.com/Dv0MCcp.png)
 
 A aplicação mobile do Cliente deverá se comunicar com a API do sistema, através de requisições realizadas, com o protocolo HTTP (*Hypertext Transfer Protocol*) e o protocolo de internet TCP IP.
 
