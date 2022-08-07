@@ -8,7 +8,10 @@
 | [Hellow World](###Hello-World)                                              |
 
 ## Preparação do Ambiente de Trabalho
+
+- Para utilizar o Flutter, basta seguir as [Instruções de Instalação](https://docs.flutter.dev/get-started/install) da página oficial
 > :construction: Projeto em construção :construction:
+
 ## Exemplos
 > :construction: Projeto em construção :construction:
 
@@ -16,3 +19,4 @@
 ### Exemplo de Persistência
 ### Comunicação com Servidor
 ### Exemplo avançado
+- [Usando o Google Maps no Flutter](https://youtu.be/VXHfbj97n94), por Jhoisnáyra Vitória.
