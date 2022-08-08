@@ -74,6 +74,120 @@ O processo deve demorar alguns minutos e pode ser acompanhado através do termin
 Ao final do processo o emulador será aberto automaticamente.
 - [Iniciando Projeto com Flutter](https://drive.google.com/file/d/1wlIFgdtGDW_jpWUayKO964MX5ezWMn89/view?usp=sharing)
 ### Exemplo de Persistência
+
+[Persistindo dados com o springboot](https://drive.google.com/file/d/1n4EP002bqabk6mTVLFQ1uw7IBVtQ3kb8/view?usp=sharing), por Anderson
+
+Primeiramente é necessário ter instalado o java na versão 17, caso não tenha você não tenha pode fazer o download [aqui](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
+Também usaremos o postgresql e recomendamos o download do pgadmin [aqui](https://www.pgadmin.org/download/)
+
+Agora, vamos iniciar o nosso projeto no site start.spring.io.
+As dependências que serão utilizadas são:Lombook, Spring web, Spring JPA e Postgresql driver.
+
+De posse do projeto, precisamos preencher o app aplication.properties para fazer a conexão com o banco de dados
+```
+spring.datasource.url= jdbc:postgresql://localhost:5432/chega_ja
+spring.datasource.username=postgres
+spring.datasource.password=1234
+spring.jpa.hibernate.ddl-auto=update
+```
+Lembrando que estes parêmetros devem ser preenchidos de acordo com a database criada em seu computador.
+
+Agora vamos criar a classe que representará uma tabela em nosso banco de dados:
+```
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+@Entity
+public class Empresa {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+    private String cnpj;
+    private String nome;
+
+    public EmpresaDto toDto(){
+        return new EmpresaDto(this.id,this.cnpj,this.nome);
+    }
+```
+A anotação que faz com que essa classe seja reconhecida como algo que gerará uma tabala em nosso banco de dados é o @Entity ele que diz que essa classe é uma entidade do banco.
+
+No entanto, não é considerado uma boa prática utilizar classes de entidades como objetos de requisições, então vamos criar duas classes, uma que será responsável por receber os dados vidos de requisições e a outra que enviará os dados da nossa API
+```
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+public class EmpresaDto {
+    private Long id;
+    private String cnpj;
+    private String nome;
+}
+```
+```
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+public class EmpresaForm {
+    private String cnpj;
+    private String nome;
+
+    public Empresa toEntity(){
+        Empresa empresa = new Empresa();
+        empresa.setCnpj(this.cnpj);
+        empresa.setNome(this.nome);
+        return empresa;
+    }
+}
+```
+Também temos que criar uma interface que será a responsável por persistir os dados de nossa entidade:
+```
+public interface EmpresaRepository extends JpaRepository<Empresa, Long> {
+}
+```
+Com isso, podemos agora, criar um método para receber um formulário(form) de uma empresa, converter em entidade Empresa, salvá-lo e depois retornar o dto para exibição.
+```
+@RequiredArgsConstructor
+@Service
+public class EmpresaService {
+    private final EmpresaRepository repository;
+
+    public EmpresaDto cadastrar(EmpresaForm form){
+        Empresa empresa = form.toEntity();
+        repository.save(empresa);
+        return empresa.toDto();
+    }
+}
+```
+Agora, vamos criar um endpoint em que possamos chamar esse método. Para mapear esse endpoint, utilizamos a anotação @RequestMapping("/empresa") que faz com que os métodos sejam chamados apartir do path "<raiz>/empresa"
+```
+@RestController
+@RequestMapping("/empresa")
+@RequiredArgsConstructor
+public class EmpresaController {
+    private final EmpresaService service;
+
+    @PostMapping
+    public ResponseEntity<EmpresaDto> cadastrar(@RequestBody EmpresaForm form, UriComponentsBuilder uriBuilder){
+        EmpresaDto dto = service.cadastrar(form);
+        URI uri = uriBuilder.path("/empresa/{id}").buildAndExpand(dto.getId()).toUri();
+        return ResponseEntity.created(uri).body(dto);
+    }
+}
+```
+Note que  a classe também recebeu a anotação @RestController que faz com que o spring entenda que se trata de uma controller de nossa API.
+    O método criado, recebe um formulário pelo corpo de sua requisição, logo trata-se de um POST e deve receber a anotação @PostMapping. Dentro dele, recebemos um form através da anotação no parâmetro @RequestBody e retornamos um ResponseEntity com o dto do objeto persisitdo através do método criado anterirormente.
+    Para testar, vamos utilizar o postman para mandar uma requisição para a url: http://localhost:8080/empresa.
+    `{
+    "cnpj":"123443/323",
+    "nome":"maria Tecidos"
+}`
+    Obtendo o seguinte retorno:
+    ``{
+    "id": 4,
+    "cnpj": "123443/323",
+    "nome": "maria Tecidos"
+}``
+    Como podemos ver, a empresa foi criada, e foi gerado um novo id único para ela.
+    Seguindo a mesma Lógica, podemos criar métodos para listar, alterar e excluir dados de uma base de dados no mesmo endpoint de "/empresa" e utilizando os outros verbos do http, como GET, PUT e DELETE.
 ### Comunicação com Servidor
 ### Usando o Google Maps no Flutter
 
