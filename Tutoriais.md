@@ -14,10 +14,65 @@
 > :construction: Projeto em construção :construction:
 
 ### Hello World
-#### Spring Boot
-- [Iniciando Projeto com Spring Boot](https://drive.google.com/file/d/14wXRcJWbWAYbnBBxxM7Fb-VMc0tQmyG2/view?usp=sharing), por Elúvya
-#### Flutter
-- [Iniciando Projeto com Flutter](https://drive.google.com/file/d/1wlIFgdtGDW_jpWUayKO964MX5ezWMn89/view?usp=sharing), por Elúvya
+### Spring Boot
+#### Iniciando com Spring Initializr
+
+1. Navegue até https://start.spring.io .
+2. Escolha Maven Project.
+3. Java
+4. Spring Boot 2.7.2
+5. Packaging Jar
+6. Java 11
+7. Clique em Dependências e selecione:    Spring Web, Spring Data JPA e H2 Database
+8. Clique em Gerar .
+9. Baixe o arquivo ZIP resultante.
+
+#### Crie um aplicativo Web simples
+
+Para criar um controlador web para um aplicativo web simples, como `src/main/java/com/example/springboot/HelloController.java`:
+
+```java
+package com.example.springboot;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class HelloController {
+
+	@GetMapping("/")
+	public String index() {
+		return "Greetings from Spring Boot!";
+	}
+
+}
+```
+A classe é sinalizada como `@RestController`, o que significa que está pronta para uso pelo Spring MVC para lidar com solicitações da web. `@GetMapping` mapas `/` para o método `index()`. Quando invocado de um navegador ou usando curl na linha de comando, o método retorna texto puro. Isso porque `@RestController` combina` @Controller` e `@ResponseBody`, duas anotações que resultam em solicitações da Web retornando dados em vez de uma view.
+- [Iniciando Projeto com Spring Boot](https://drive.google.com/file/d/14wXRcJWbWAYbnBBxxM7Fb-VMc0tQmyG2/view?usp=sharing)
+### Flutter
+#### Criando um aplicativo com Flutter
+Com o Flutter já instalado na sua máquina, basta abrir o terminal Windows e navegar até a pasta desejada para inicializar seu projeto e executar o comando abaixo: 
+ ```
+flutter create primeiro_app
+```
+O Flutter ficará encarregado de criar todos os arquivos da aplicação. Ainda no terminal navege até o diretório em que foi criado: 
+```
+cd primeiro_app
+```
+Para abrir o Visual Studio Code digite:
+```
+code .
+```
+#### Executando o aplicativo Flutter em um Emulador Android
+
+Com o emulador já instalado e configurado, abra o arquivo `lib/main.dart`, no Visual Studio Code. Toda a aplicação será iniciada através da função `main` no início do arquivo.
+No terminal digite: 
+```
+flutter run
+```
+O processo deve demorar alguns minutos e pode ser acompanhado através do terminal.
+Ao final do processo o emulador será aberto automaticamente.
+- [Iniciando Projeto com Flutter](https://drive.google.com/file/d/1wlIFgdtGDW_jpWUayKO964MX5ezWMn89/view?usp=sharing)
 ### Exemplo de Persistência
 ### Comunicação com Servidor
 ### Usando o Google Maps no Flutter
