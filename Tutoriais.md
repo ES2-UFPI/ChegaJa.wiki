@@ -7,15 +7,13 @@
 - [Exemplo de comunicação com servidor](###Comunicação-com-Servidor) 
 - [Usando o Google Maps no Flutter](###Usando-o-Google-Maps-no-Flutter)                                     
                                               
-
 ## Preparação do Ambiente de Trabalho
 
 - Para utilizar o Flutter, basta seguir as [Instruções de Instalação](https://docs.flutter.dev/get-started/install) da página oficial
-> :construction: Projeto em construção :construction:
 
-### Hello World
-### Spring Boot
-#### Iniciando com Spring Initializr
+---
+
+### Iniciando com Spring Initializr
 
 1. Navegue até https://start.spring.io .
 2. Escolha Maven Project.
@@ -48,8 +46,12 @@ public class HelloController {
 }
 ```
 A classe é sinalizada como `@RestController`, o que significa que está pronta para uso pelo Spring MVC para lidar com solicitações da web. `@GetMapping` mapas `/` para o método `index()`. Quando invocado de um navegador ou usando curl na linha de comando, o método retorna texto puro. Isso porque `@RestController` combina` @Controller` e `@ResponseBody`, duas anotações que resultam em solicitações da Web retornando dados em vez de uma view.
-- [Iniciando Projeto com Spring Boot](https://drive.google.com/file/d/14wXRcJWbWAYbnBBxxM7Fb-VMc0tQmyG2/view?usp=sharing)
-### Flutter
+
+Caso queira, também pode assistir ao vídeo [Iniciando Projeto com Spring Boot](https://drive.google.com/file/d/14wXRcJWbWAYbnBBxxM7Fb-VMc0tQmyG2/view?usp=sharing), por Eluvya Piauilino.
+
+---
+
+### Iniciando com Flutter
 #### Criando um aplicativo com Flutter
 Com o Flutter já instalado na sua máquina, basta abrir o terminal Windows e navegar até a pasta desejada para inicializar seu projeto e executar o comando abaixo: 
  ```
@@ -72,10 +74,12 @@ flutter run
 ```
 O processo deve demorar alguns minutos e pode ser acompanhado através do terminal.
 Ao final do processo o emulador será aberto automaticamente.
-- [Iniciando Projeto com Flutter](https://drive.google.com/file/d/1wlIFgdtGDW_jpWUayKO964MX5ezWMn89/view?usp=sharing)
-### Exemplo de Persistência
 
-[Persistindo dados com o springboot](https://drive.google.com/file/d/1n4EP002bqabk6mTVLFQ1uw7IBVtQ3kb8/view?usp=sharing), por Anderson
+Caso queira, também pode assistir ao vídeo [Iniciando Projeto com Flutter](https://drive.google.com/file/d/1wlIFgdtGDW_jpWUayKO964MX5ezWMn89/view?usp=sharing), por Eluvya Piauilino.
+
+--- 
+
+### Persistindo dados com o springboot
 
 Primeiramente é necessário ter instalado o java na versão 17, caso não tenha você não tenha pode fazer o download [aqui](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
 Também usaremos o postgresql e recomendamos o download do pgadmin [aqui](https://www.pgadmin.org/download/)
@@ -188,7 +192,14 @@ Note que  a classe também recebeu a anotação @RestController que faz com que 
 }``
     Como podemos ver, a empresa foi criada, e foi gerado um novo id único para ela.
     Seguindo a mesma Lógica, podemos criar métodos para listar, alterar e excluir dados de uma base de dados no mesmo endpoint de "/empresa" e utilizando os outros verbos do http, como GET, PUT e DELETE.
+
+Caso queira, também pode assistir ao vídeo [Persistindo dados com o springboot](https://drive.google.com/file/d/1n4EP002bqabk6mTVLFQ1uw7IBVtQ3kb8/view?usp=sharing), por Anderson Araújo.
+
+---
+
 ### Comunicação com Servidor
+
+---
 ### Usando o Google Maps no Flutter
 
 Para usar o Google Maps no Flutter usamos a biblioteca [Google Maps Flutter](https://pub.dev/packages/google_maps_flutter/install). Vale ressaltar que na documentação do pacote já temos os passos a serem feitos.
@@ -284,4 +295,4 @@ class _MapsPageState extends State<MapsPage> {
 
 ```
 
-Caso queira, também pode assistir ao vídeo [Usando o Google Maps no Flutter](https://youtu.be/VXHfbj97n94).
+Caso queira, também pode assistir ao vídeo [Usando o Google Maps no Flutter](https://youtu.be/VXHfbj97n94), por Jhoisnáyra Vitória.
