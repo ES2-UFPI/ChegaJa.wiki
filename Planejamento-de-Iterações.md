@@ -11,7 +11,7 @@
 |-----------------|--------------------|
 | Data de início  | 09/08/2022         |
 | Data de término | 23/08/2022         |
-| Total de pontos |                    |
+| Total de pontos | 46                 |
 | Duração         | 14 dias            |
 | Líder           | Anderson Guimarães |
 
