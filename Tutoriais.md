@@ -199,6 +199,14 @@ Caso queira, também pode assistir ao vídeo [Persistindo dados com o springboot
 
 ### Comunicação com Servidor
 
+Depois de criar um projeto em flutter é necessário instalar o pacote dio. Para instalar o pacote, deve ir no arquivo `pubspec.yaml` e adicionar a seguinte dependência:
+
+```
+dependencies:
+  dio: ^3.0.10
+```
+
+Caso queira, também pode assistir ao vídeo [Tutorial Comunicação com servidor(Flutter com dio)](https://drive.google.com/file/d/1AmDeJrIQ3uYeXeozzuaCs81njNwvyEVj/view?usp=sharing), por Rubem Eslley.
 ---
 ### Usando o Google Maps no Flutter
 
