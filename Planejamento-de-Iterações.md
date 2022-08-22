@@ -36,3 +36,12 @@
 | 2 - Cadastro de pacotes         | CRUD de pacotes (backend)                                                           |  [#5](https://github.com/ES2-UFPI/ChegaJa/issues/5)      |    2   | Anderson Araújo                     |            |
 | 2 - Cadastro de pacotes         | CRUD de pacotes (frontend)                                                          |   [#6](https://github.com/ES2-UFPI/ChegaJa/issues/6)     |    8   | Eluvya Piauilino Jhoisnáyra Vitória |            |
 | 3 - Cálculo do valor da entrega | Criar cálculo do valor da entrega com base na distância e peso (frontend e backend) |    [#7](https://github.com/ES2-UFPI/ChegaJa/issues/7)    |    5   | Rubem Eslley                        |            |
+
+## Avaliação de desempenho
+
+|       Membro       |                    Desempenho                   | Avaliação |
+|:------------------:|:-----------------------------------------------:|-----------|
+| Anderson Araújo    | Todas as atividades possíveis foram concluídas. | 1.0       |
+| Eluvya Piaulino    | Todas as atividades possíveis foram concluídas. | 1.0       |
+| Jhoisnáyra Vitória | Todas as atividades possíveis foram concluídas. | 1.0       |
+| Rubem Eslley       | Todas as atividades possíveis foram concluídas. | 1.0       |
