@@ -30,13 +30,13 @@
 
 |           Backlog Item          |                                      Atividade                                      | Issues | Pontos |             Responsável             | Finalizada |
 |:-------------------------------:|:-----------------------------------------------------------------------------------:|:------:|:------:|:-----------------------------------:|:----------:|
-| 1 - Solicitação de Entrega      | Prototipação de telas                                                               |   [#1](https://github.com/ES2-UFPI/ChegaJa/issues/1)     |    8   | Jhoisnáyra Vitória Eluvya Piauilino |            |
-| 1 - Solicitação de Entrega      | Criar classes iniciais (backend)                                                    |   [#2](https://github.com/ES2-UFPI/ChegaJa/issues/2)     |    5   | Anderson Araújo                     |            |
-| 1 - Solicitação de Entrega      | Criar classes iniciais (frontend)                                                   |     [#3](https://github.com/ES2-UFPI/ChegaJa/issues/3)   |    5   | Jhoisnáyra Vitória                  |            |
+| 1 - Solicitação de Entrega      | Prototipação de telas                                                               |   [#1](https://github.com/ES2-UFPI/ChegaJa/issues/1)     |    8   | Jhoisnáyra Vitória Eluvya Piauilino |      ok      |
+| 1 - Solicitação de Entrega      | Criar classes iniciais (backend)                                                    |   [#2](https://github.com/ES2-UFPI/ChegaJa/issues/2)     |    5   | Anderson Araújo                     |      ok      |
+| 1 - Solicitação de Entrega      | Criar classes iniciais (frontend)                                                   |     [#3](https://github.com/ES2-UFPI/ChegaJa/issues/3)   |    5   | Jhoisnáyra Vitória                  |     ok       |
 | 1 - Solicitação de Entrega      | Criar método para procurar entregador mais próximo (frontend)                       |     [#4](https://github.com/ES2-UFPI/ChegaJa/issues/4)   |   13   | Jhoisnáyra Vitória Rubem Eslley     |            |
-| 2 - Cadastro de pacotes         | CRUD de pacotes (backend)                                                           |  [#5](https://github.com/ES2-UFPI/ChegaJa/issues/5)      |    2   | Anderson Araújo                     |            |
-| 2 - Cadastro de pacotes         | Telas de pacotes (frontend)                                                          |   [#6](https://github.com/ES2-UFPI/ChegaJa/issues/6)     |    8   | Eluvya Piauilino Jhoisnáyra Vitória |            |
-| 3 - Cálculo do valor da entrega | Criar cálculo do valor da entrega com base na distância e peso (frontend e backend) |    [#7](https://github.com/ES2-UFPI/ChegaJa/issues/7)    |    5   | Rubem Eslley                        |            |
+| 2 - Cadastro de pacotes         | CRUD de pacotes (backend)                                                           |  [#5](https://github.com/ES2-UFPI/ChegaJa/issues/5)      |    2   | Anderson Araújo                     |      ok      |
+| 2 - Cadastro de pacotes         | Telas de pacotes (frontend)                                                          |   [#6](https://github.com/ES2-UFPI/ChegaJa/issues/6)     |    8   | Eluvya Piauilino Jhoisnáyra Vitória |      ok      |
+| 3 - Cálculo do valor da entrega | Criar cálculo do valor da entrega com base na distância e peso (frontend e backend) |    [#7](https://github.com/ES2-UFPI/ChegaJa/issues/7)    |    5   | Rubem Eslley                        |     ok       |
 
 ## Avaliação de desempenho
 
