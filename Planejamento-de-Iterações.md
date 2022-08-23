@@ -2,7 +2,8 @@
 
 | Data       | Versão | Descrição              | Ator            |
 |------------|--------|------------------------|-----------------|
-| 09/08/2022 | 1.0.0  | Sprint 1: Planejamento | Anderson Araújo |
+| 09/08/2022 | 0.1  | Sprint 1: Planejamento | Anderson Araújo |
+| 22/08/2022 | 0.2  | Sprint 1: Review| Anderson Araújo |
 
 ### 1ª Iteração
 
