@@ -4,6 +4,7 @@
 |------------|--------|------------------------|-----------------|
 | 09/08/2022 | 0.1  | Sprint 1: Planejamento | Anderson Araújo |
 | 22/08/2022 | 0.2  | Sprint 1: Review| Anderson Araújo |
+| 29/08/2022 | 0.3  | Sprint 1: Retrospective| Anderson Araújo |
 
 ### 1ª Iteração
 
@@ -60,3 +61,18 @@
 
 ### Implementado
 Tudo exceto foi implementado, com exceção do método para procurar entregador mais próximo.
+
+## Sprint Retrospective
+
+### Problemas
+* Tarefas passaram muito tempo com impedimentos.
+* Não foi observado os requistos de cada tarefa.
+* Houve dificuldade de gerencia no versionamento entre back e front ao realizar o deploy do backend.
+* Dificuldade na adaptação com as novas tecnologias.
+* Comunicação entre a equipe demorou para se tornar efetiva.
+### Ações
+* Relatar impedimentos o quanto antes e criar novas tarefas se necessário para resolver o problema.
+* Analisar à fundo no momento de criação das tarefas
+* Criar uma branch direcionada somente ao deploy do backend
+* Pair programing(programação em par) para acelerar a adaptação.
+* Relatar problemas e dúvidas em momentos além da daily.
