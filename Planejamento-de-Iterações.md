@@ -5,6 +5,7 @@
 | 09/08/2022 | 0.1  | Sprint 1: Planejamento | Anderson Araújo |
 | 22/08/2022 | 0.2  | Sprint 1: Review| Anderson Araújo |
 | 29/08/2022 | 0.3  | Sprint 1: Retrospective| Anderson Araújo |
+| 31/08/2022 | 0.3  | Sprint 2: Planejamento | Rubem Eslley |
 
 ### 1ª Iteração
 
@@ -102,12 +103,12 @@ Tudo exceto foi implementado, com exceção do método para procurar entregador 
 
 |           Backlog Item          |                                      Atividade                                      | Pontos | Responsáveis |             Issues             | Finalizada |
 |:-------------------------------:|:-----------------------------------------------------------------------------------:|:------:|:------:|:-----------------------------------:|:----------:|
-| 1 - Solicitação de entrega                                                               |    Criar método que captura geolocalização do entregado quando ele estiver disponível(frontend)  |    8   | Jhoisnáyra Vitória Eluvya Piauilino |           |
-| 1 - Solicitação de entrega                                                               |    Rota para atualizar geolocalização do entregador(backend)  |    2   | Anderson Araújo |            |
-| 1 - Solicitação de entrega                                                               |    Criar rota para filtrar conjunto de entregadores no raio da empresa(backend)  |    13   | Anderson Araújo |            |
-| 1 - Solicitação de entrega                                                               |    Enviar notificação de solicitação de entrega para o entregador mais próximo(frontend)  |    13   | Rubem Eslley |           |
-| 1 - Solicitação de entrega                                                               |  Criar rota para enviar notificação de solicitação de entrega para o entregador mais próximo(backend)  |    15   | Rubem Eslley |           |
-| 1 - Solicitação de entrega                                                               |    Consumir a API do backend   |    8   | Jhoisnáyra Vitória Eluvya Piauilino |            |
-| 5 - Confirmar Aceite de pedido de entrega                                                               |    Integrar com a API de Push Notifications(frontend)|    15   | Jhoisnáyra Vitória Eluvya Piauilino |            |
-| 5 - Confirmar Aceite de pedido de entrega                                                               |    Integrar com a API de Push Notifications(backend)|    13   | Anderson Araújo |           |
-| 5 - Confirmar Aceite de pedido de entrega                                                               |    Exibir página para o entregador aceitar ou rejeitar a entrega|    8   | Rubem Eslley |           |
+| 1 - Solicitação de entrega                                                               |    Criar método que captura geolocalização do entregado quando ele estiver disponível(frontend)  |    8   | Jhoisnáyra Vitória Eluvya Piauilino | [#14](https://github.com/ES2-UFPI/ChegaJa/issues/14) |
+| 1 - Solicitação de entrega                                                               |    Rota para atualizar geolocalização do entregador(backend)  |    2   | Anderson Araújo |     [#15](https://github.com/ES2-UFPI/ChegaJa/issues/15)       |
+| 1 - Solicitação de entrega                                                               |    Criar rota para filtrar conjunto de entregadores no raio da empresa(backend)  |    13   | Anderson Araújo |   [#16](https://github.com/ES2-UFPI/ChegaJa/issues/16)         |
+| 1 - Solicitação de entrega                                                               |    Enviar notificação de solicitação de entrega para o entregador mais próximo(frontend)  |    13   | Rubem Eslley |     [#19](https://github.com/ES2-UFPI/ChegaJa/issues/19)      |
+| 1 - Solicitação de entrega                                                               |  Criar rota para enviar notificação de solicitação de entrega para o entregador mais próximo(backend)  |    15   | Rubem Eslley |     [#20](https://github.com/ES2-UFPI/ChegaJa/issues/20)      |
+| 1 - Solicitação de entrega                                                               |    Consumir a API do backend   |    8   | Jhoisnáyra Vitória Eluvya Piauilino |   [#21](https://github.com/ES2-UFPI/ChegaJa/issues/21)         |
+| 5 - Confirmar Aceite de pedido de entrega                                                               |    Integrar com a API de Push Notifications(frontend)|    15   | Jhoisnáyra Vitória Eluvya Piauilino |   [#22](https://github.com/ES2-UFPI/ChegaJa/issues/22)         |
+| 5 - Confirmar Aceite de pedido de entrega                                                               |    Integrar com a API de Push Notifications(backend)|    13   | Anderson Araújo |     [#18](https://github.com/ES2-UFPI/ChegaJa/issues/18)      |
+| 5 - Confirmar Aceite de pedido de entrega                                                               |    Exibir página para o entregador aceitar ou rejeitar a entrega|    8   | Rubem Eslley |      [#17](https://github.com/ES2-UFPI/ChegaJa/issues/17)     |
