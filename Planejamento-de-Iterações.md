@@ -76,3 +76,38 @@ Tudo exceto foi implementado, com exceção do método para procurar entregador 
 * Criar uma branch direcionada somente ao deploy do backend
 * Pair programing(programação em par) para acelerar a adaptação.
 * Relatar problemas e dúvidas em momentos além da daily.
+
+### 2ª Iteração
+
+#### Informações da Sprint
+| Descrição       | Valor              |
+|-----------------|--------------------|
+| Data de início  | 01/09/2022         |
+| Data de término | 15/09/2022         |
+| Total de pontos | 95                |
+| Duração         | 15 dias            |
+| Líder           | Rubem Eslley       |
+
+
+#### Papéis
+| Papel                              | Nome               |
+|------------------------------------|--------------------|
+| Pessoa Desenvolvedora e Avaliadora | Anderson Araújo    |
+| Pessoa Desenvolvedora e Avaliadora | Eluvya Piauilino   |
+| Pessoa Desenvolvedora e Avaliadora | Jhoisnáyra Vitória |
+| Pessoa Desenvolvedora e Avaliadora | Rubem Eslley       |
+
+
+#### História Planejada do Sprint
+
+|           Backlog Item          |                                      Atividade                                      | Pontos | Responsáveis |             Issues             | Finalizada |
+|:-------------------------------:|:-----------------------------------------------------------------------------------:|:------:|:------:|:-----------------------------------:|:----------:|
+| 1 - Solicitação de entrega                                                               |    Criar método que captura geolocalização do entregado quando ele estiver disponível(frontend)  |    8   | Jhoisnáyra Vitória Eluvya Piauilino |           |
+| 1 - Solicitação de entrega                                                               |    Rota para atualizar geolocalização do entregador(backend)  |    2   | Anderson Araújo |            |
+| 1 - Solicitação de entrega                                                               |    Criar rota para filtrar conjunto de entregadores no raio da empresa(backend)  |    13   | Anderson Araújo |            |
+| 1 - Solicitação de entrega                                                               |    Enviar notificação de solicitação de entrega para o entregador mais próximo(frontend)  |    13   | Rubem Eslley |           |
+| 1 - Solicitação de entrega                                                               |  Criar rota para enviar notificação de solicitação de entrega para o entregador mais próximo(backend)  |    15   | Rubem Eslley |           |
+| 1 - Solicitação de entrega                                                               |    Consumir a API do backend   |    8   | Jhoisnáyra Vitória Eluvya Piauilino |            |
+| 5 - Confirmar Aceite de pedido de entrega                                                               |    Integrar com a API de Push Notifications(frontend)|    15   | Jhoisnáyra Vitória Eluvya Piauilino |            |
+| 5 - Confirmar Aceite de pedido de entrega                                                               |    Integrar com a API de Push Notifications(backend)|    13   | Anderson Araújo |           |
+| 5 - Confirmar Aceite de pedido de entrega                                                               |    Exibir página para o entregador aceitar ou rejeitar a entrega|    8   | Rubem Eslley |           |
