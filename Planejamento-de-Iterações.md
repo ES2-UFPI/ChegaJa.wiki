@@ -114,3 +114,34 @@ Tudo exceto foi implementado, com exceção do método para procurar entregador 
 | 5 - Confirmar Aceite de pedido de entrega                                                               |    Exibir página para o entregador aceitar ou rejeitar a entrega|    8   | Rubem Eslley |      [#17](https://github.com/ES2-UFPI/ChegaJa/issues/17)     |
 |                                                            |    Criar telas do entregador|    5   | Jhoisnáyra Vitória Eluvya Piauilino |      [#28](https://github.com/ES2-UFPI/ChegaJa/issues/28)     |
 |                                                            |    Refatorar métodos post: cliente, endereço e pacote [front-end]|    5   | Jhoisnáyra Vitória Eluvya Piauilino |      [#25](https://github.com/ES2-UFPI/ChegaJa/issues/25)     |
+
+## Avaliação de desempenho
+
+|       Membro       |                    Desempenho                   | Avaliação |
+|:------------------:|:-----------------------------------------------:|-----------|
+| Anderson Araújo    | Todas as atividades possíveis foram concluídas. | 1.0       |
+| Eluvya Piaulino    | Todas as atividades possíveis foram concluídas. | 1.1       |
+| Jhoisnáyra Vitória | Todas as atividades possíveis foram concluídas. | 1.1       |
+| Rubem Eslley       | Todas as atividades possíveis foram concluídas. | 0.8       |
+
+## Sprint Review
+
+### Planejado
+- Implementar integração contínua para realizar testes do flutter
+- Corrigir retorno do método de calcular preço da entrega
+- *Criar telas do entregador 
+- *Refatorar metodos post: cliente, endereço e pacote [front-end]
+- *Alterar post de pacotes para incluir cliente e endereco
+- Consumir a API do backend
+- Integrar com a API de Push Notifications(backend)
+- Rota para atualizar geolocalização do entregador(backend)
+- Criar método captura geolocalização do entregador quando ele estiver disponível(frontend)
+
+### Não implementado
+- Integrar com a API de Push Notifications(frontend)
+- Criar rota para enviar notificação de solicitação de entrega para o entregador mais próximo(backend)
+- Enviar notificação de solicitação de entrega para o entregador mais próximo(frontend)
+- Exibir página para o entregador aceitar ou rejeitar a entrega
+- Criar rota para filtrar conjunto de entregadores no raio da empresa(backend)
+- Criar método para procurar entregador mais próximo
+
