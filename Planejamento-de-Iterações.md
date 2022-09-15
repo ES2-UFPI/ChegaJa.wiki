@@ -5,7 +5,8 @@
 | 09/08/2022 | 0.1  | Sprint 1: Planejamento | Anderson Araújo |
 | 22/08/2022 | 0.2  | Sprint 1: Review| Anderson Araújo |
 | 29/08/2022 | 0.3  | Sprint 1: Retrospective| Anderson Araújo |
-| 31/08/2022 | 0.3  | Sprint 2: Planejamento | Rubem Eslley |
+| 31/08/2022 | 0.4  | Sprint 2: Planejamento | Rubem Eslley |
+| 14/09/2022 | 0.5  | Sprint 2: Review | Rubem Eslley |
 
 ### 1ª Iteração
 
@@ -85,7 +86,7 @@ Tudo exceto foi implementado, com exceção do método para procurar entregador 
 |-----------------|--------------------|
 | Data de início  | 01/09/2022         |
 | Data de término | 15/09/2022         |
-| Total de pontos | 95                |
+| Total de pontos | 105                |
 | Duração         | 15 dias            |
 | Líder           | Rubem Eslley       |
 
