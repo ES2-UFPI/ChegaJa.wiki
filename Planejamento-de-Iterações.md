@@ -7,6 +7,7 @@
 | 29/08/2022 | 0.3  | Sprint 1: Retrospective| Anderson Araújo |
 | 31/08/2022 | 0.4  | Sprint 2: Planejamento | Rubem Eslley |
 | 14/09/2022 | 0.5  | Sprint 2: Review | Rubem Eslley |
+| 26/09/2022 | 0.6  | Sprint 2: Retrospective | Rubem Eslley |
 
 ### 1ª Iteração
 
@@ -145,4 +146,16 @@ Tudo exceto foi implementado, com exceção do método para procurar entregador 
 - Exibir página para o entregador aceitar ou rejeitar a entrega
 - Criar rota para filtrar conjunto de entregadores no raio da empresa(backend)
 - Criar método para procurar entregador mais próximo
+
+## Sprint Retrospective
+
+### Problemas
+* Algumas tarefas passaram certo tempo com impedimento.
+* Não foram implementados testes unitários.
+* Foram planejadas muitas tarefas além do que a equipe conseguia implementar.
+
+### Ações
+* Relatar impedimentos o quanto antes e criar novas tarefas se necessário para resolver o problema.
+* Inserir a implementação de testes antes da conclusão das issues.
+* Planejar menos atividades por sprint.
 
