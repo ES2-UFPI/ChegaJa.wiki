@@ -8,6 +8,7 @@
 | 31/08/2022 | 0.4  | Sprint 2: Planejamento | Rubem Eslley |
 | 14/09/2022 | 0.5  | Sprint 2: Review | Rubem Eslley |
 | 26/09/2022 | 0.6  | Sprint 2: Retrospective | Rubem Eslley |
+| 26/09/2022 | 0.7  | Sprint 3: Planejamento| Eluvya Piauilino |
 
 ## 1ª Iteração
 
