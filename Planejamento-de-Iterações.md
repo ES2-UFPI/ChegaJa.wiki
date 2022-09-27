@@ -9,7 +9,7 @@
 | 14/09/2022 | 0.5  | Sprint 2: Review | Rubem Eslley |
 | 26/09/2022 | 0.6  | Sprint 2: Retrospective | Rubem Eslley |
 
-### 1ª Iteração
+## 1ª Iteração
 
 #### Informações da Sprint
 | Descrição       | Valor              |
@@ -80,7 +80,7 @@ Tudo exceto foi implementado, com exceção do método para procurar entregador 
 * Pair programing(programação em par) para acelerar a adaptação.
 * Relatar problemas e dúvidas em momentos além da daily.
 
-### 2ª Iteração
+## 2ª Iteração
 
 #### Informações da Sprint
 | Descrição       | Valor              |
@@ -159,3 +159,34 @@ Tudo exceto foi implementado, com exceção do método para procurar entregador 
 * Inserir a implementação de testes antes da conclusão das issues.
 * Planejar menos atividades por sprint.
 
+## 3ª Iteração
+
+#### Informações da Sprint
+| Descrição       | Valor              |
+|-----------------|--------------------|
+| Data de início  | 27/09/2022         |
+| Data de término | 04/10/2022         |
+| Total de pontos | 65                |
+| Duração         | 10 dias            |
+| Líder           | Eluvya Piauilino |
+
+
+#### Papéis
+| Papel                              | Nome               |
+|------------------------------------|--------------------|
+| Pessoa Desenvolvedora e Avaliadora | Anderson Araújo    |
+| Pessoa Desenvolvedora e Avaliadora | Eluvya Piauilino   |
+| Pessoa Desenvolvedora e Avaliadora | Jhoisnáyra Vitória |
+| Pessoa Desenvolvedora e Avaliadora | Rubem Eslley       |
+
+
+#### História Planejada do Sprint
+
+|           Backlog Item          |                                      Atividade                                      | Pontos | Responsáveis |             Issues             | Finalizada |
+|:-------------------------------:|:-----------------------------------------------------------------------------------:|:------:|:------:|:-----------------------------------:|:----------:|
+| 1 - Solicitação de entrega                                                               |    Criar rota para filtrar conjunto de entregadores no raio da empresa(backend)  |    13   | Anderson Araújo |   [#16](https://github.com/ES2-UFPI/ChegaJa/issues/16)         |
+| 1 - Solicitação de entrega                                                               |    Enviar notificação de solicitação de entrega para o entregador mais próximo(frontend)  |    13   | Rubem Eslley |     [#19](https://github.com/ES2-UFPI/ChegaJa/issues/19)      |
+| 1 - Solicitação de entrega                                                               |  Criar rota para enviar notificação de solicitação de entrega para o entregador mais próximo(backend)  |    15   | Anderson Araújo |     [#20](https://github.com/ES2-UFPI/ChegaJa/issues/20)      |
+| 5 - Confirmar Aceite de pedido de entrega                                                               |    Integrar com a API de Push Notifications(frontend)|    15   | Jhoisnáyra Vitória Eluvya Piauilino |   [#22](https://github.com/ES2-UFPI/ChegaJa/issues/22)         |
+| 5 - Confirmar Aceite de pedido de entrega                                                               |    Exibir página para o entregador aceitar ou rejeitar a entrega|    8   | Rubem Eslley |      [#17](https://github.com/ES2-UFPI/ChegaJa/issues/17)     |
+| 5 - Confirmação de recolhimento na empresa      |    Criar rota para alterar status da entrega para 'recolhida' (backend)|    1   | Anderson Araújo |      [#38](https://github.com/ES2-UFPI/ChegaJa/issues/38)
