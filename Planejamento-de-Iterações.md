@@ -167,7 +167,7 @@ Tudo exceto foi implementado, com exceção do método para procurar entregador 
 |-----------------|--------------------|
 | Data de início  | 27/09/2022         |
 | Data de término | 04/10/2022         |
-| Total de pontos | 65                |
+| Total de pontos | 69                 |
 | Duração         | 10 dias            |
 | Líder           | Eluvya Piauilino |
 
