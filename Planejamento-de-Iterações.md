@@ -185,13 +185,13 @@ Tudo exceto foi implementado, com exceção do método para procurar entregador 
 
 |           Backlog Item          |                                      Atividade                                      | Pontos | Responsáveis |             Issues             | Finalizada |
 |:-------------------------------:|:-----------------------------------------------------------------------------------:|:------:|:------:|:-----------------------------------:|:----------:|
-| 1 - Solicitação de entrega                                                               |    Criar rota para filtrar conjunto de entregadores no raio da empresa(backend)  |    13   | Anderson Araújo |   [#16](https://github.com/ES2-UFPI/ChegaJa/issues/16)         |
+| 1 - Solicitação de entrega                                                               |    Criar rota para filtrar conjunto de entregadores no raio da empresa(backend)  |    13   | Anderson Araújo |   [#16](https://github.com/ES2-UFPI/ChegaJa/issues/16)         | OK
 | 1 - Solicitação de entrega                                                               |    Enviar notificação de solicitação de entrega para o entregador mais próximo(frontend)  |    13   | Jhoisnáyra Vitória Eluvya Piauilino |     [#19](https://github.com/ES2-UFPI/ChegaJa/issues/19)      |
-| 1 - Solicitação de entrega                                                               |  Criar rota para enviar notificação de solicitação de entrega para o entregador mais próximo(backend)  |    15   | Rubem Eslley |     [#20](https://github.com/ES2-UFPI/ChegaJa/issues/20)      |
-| 5 - Confirmar Aceite de pedido de entrega                                                               |    Integrar com a API de Push Notifications(frontend)|    15   | Jhoisnáyra Vitória Eluvya Piauilino |   [#22](https://github.com/ES2-UFPI/ChegaJa/issues/22)         |
+| 1 - Solicitação de entrega                                                               |  Criar rota para enviar notificação de solicitação de entrega para o entregador mais próximo(backend)  |    15   | Rubem Eslley |     [#20](https://github.com/ES2-UFPI/ChegaJa/issues/20)      | OK
+| 5 - Confirmar Aceite de pedido de entrega                                                               |    Integrar com a API de Push Notifications(frontend)|    15   | Jhoisnáyra Vitória Eluvya Piauilino |   [#22](https://github.com/ES2-UFPI/ChegaJa/issues/22)         | OK
 | 5 - Confirmar Aceite de pedido de entrega                                                               |    Exibir página para o entregador aceitar ou rejeitar a entrega|    8   | Rubem Eslley |      [#17](https://github.com/ES2-UFPI/ChegaJa/issues/17)     |
-| 7 - Confirmação de recolhimento na empresa      |    Criar rota para alterar status da entrega para 'recolhida' (backend)|    1   | Anderson Araújo |      [#38](https://github.com/ES2-UFPI/ChegaJa/issues/38)
-| 8 - Tela Principal      |    Criar tela de navegação entre empresa e entregador|    4   | Jhoisnáyra Vitória Eluvya Piauilino |      [#39](https://github.com/ES2-UFPI/ChegaJa/tree/%2339_tela_principal)
+| 7 - Confirmação de recolhimento na empresa      |    Criar rota para alterar status da entrega para 'recolhida' (backend)|    1   | Anderson Araújo |      [#38](https://github.com/ES2-UFPI/ChegaJa/issues/38)| OK
+| 8 - Tela Principal      |    Criar tela de navegação entre empresa e entregador|    4   | Jhoisnáyra Vitória Eluvya Piauilino |      [#39](https://github.com/ES2-UFPI/ChegaJa/tree/%2339_tela_principal) | OK
 
 ## Avaliação de desempenho
 
@@ -206,31 +206,37 @@ Tudo exceto foi implementado, com exceção do método para procurar entregador 
 
 |       Membro       |                    Link | 
 |:------------------:|:-----------------------------------------------:|
-| Anderson Araújo    |  | 
+| Anderson Araújo    | https://github.com/ES2-UFPI/ChegaJa/commit/5580a3446fd4c5daa2a452c834cb288d3ee96a7c | 
 | Eluvya Piaulino    | https://github.com/ES2-UFPI/ChegaJa/commit/55d0e940e439e058a61d67292121eedd6f9a5510 | 
-| Jhoisnáyra Vitória |  | 
-| Rubem Eslley       |  | 
+| Jhoisnáyra Vitória | https://github.com/ES2-UFPI/ChegaJa/commit/923924cf54a66ef6b1aee315fedfdc0de5e81e63 | 
+| Rubem Eslley       |   | 
 
 ## Sprint Review
 
 ### Planejado
-- Tela Principal
-- 
-- 
-- 
-- 
+- Criar tela de navegação entre empresa e entregador
+- Criar rota para filtrar conjunto de entregadores no raio da empresa(backend)
+- Enviar notificação de solicitação de entrega para o entregador mais próximo(frontend)
+- Criar rota para enviar notificação de solicitação de entrega para o entregador mais próximo(backend)
+- Integrar com a API de Push Notifications(frontend)
+- Criar rota para alterar status da entrega para 'recolhida' (backend)
+- Exibir página para o entregador aceitar ou rejeitar a entrega
 
 ### Implementado
-
+- Criar tela de navegação entre empresa e entregador
+- Criar rota para filtrar conjunto de entregadores no raio da empresa(backend)
+- Criar rota para enviar notificação de solicitação de entrega para o entregador mais próximo(backend)
+- Integrar com a API de Push Notifications(frontend)
+- Criar rota para alterar status da entrega para 'recolhida' (backend)
 
 ## Sprint Retrospective
 
 ### Problemas
-* 
-* 
-* 
+* Sprint muito curta
+* Algumas implementações se 'perderam' devido a não realização do merge corretamente
+* As estimativas das tarefas foram imprecisas, surgiram muitas que não estavam planejadas
 
 ### Ações
-* 
-* 
-* 
+* Mensurar melhor as tarefas
+* Mais cuidado nos pull requests
+* Sprint com mais tempo
