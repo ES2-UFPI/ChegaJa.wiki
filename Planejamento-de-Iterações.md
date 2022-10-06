@@ -192,3 +192,36 @@ Tudo exceto foi implementado, com exceção do método para procurar entregador 
 | 5 - Confirmar Aceite de pedido de entrega                                                               |    Exibir página para o entregador aceitar ou rejeitar a entrega|    8   | Rubem Eslley |      [#17](https://github.com/ES2-UFPI/ChegaJa/issues/17)     |
 | 7 - Confirmação de recolhimento na empresa      |    Criar rota para alterar status da entrega para 'recolhida' (backend)|    1   | Anderson Araújo |      [#38](https://github.com/ES2-UFPI/ChegaJa/issues/38)
 | 8 - Tela Principal      |    Criar tela de navegação entre empresa e entregador|    4   | Jhoisnáyra Vitória Eluvya Piauilino |      [#39](https://github.com/ES2-UFPI/ChegaJa/tree/%2339_tela_principal)
+
+## Avaliação de desempenho
+
+|       Membro       |                    Desempenho                   | Avaliação |
+|:------------------:|:-----------------------------------------------:|-----------|
+| Anderson Araújo    | Todas as atividades possíveis foram concluídas. | 1.0       |
+| Eluvya Piaulino    | Todas as atividades possíveis foram concluídas. | 1.0       |
+| Jhoisnáyra Vitória | Todas as atividades possíveis foram concluídas. | 1.0       |
+| Rubem Eslley       | Todas as atividades possíveis foram concluídas. | 1.0       |
+
+## Sprint Review
+
+### Planejado
+- Tela Principal
+- 
+- 
+- 
+- 
+
+### Implementado
+
+
+## Sprint Retrospective
+
+### Problemas
+* 
+* 
+* 
+
+### Ações
+* 
+* 
+* 
