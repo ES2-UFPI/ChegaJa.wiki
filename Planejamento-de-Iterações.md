@@ -202,6 +202,15 @@ Tudo exceto foi implementado, com exceção do método para procurar entregador 
 | Jhoisnáyra Vitória | Todas as atividades possíveis foram concluídas. | 1.0       |
 | Rubem Eslley       | Todas as atividades possíveis foram concluídas. | 1.0       |
 
+## Atividade de Refatoração
+
+|       Membro       |                    Link | 
+|:------------------:|:-----------------------------------------------:|
+| Anderson Araújo    |  | 
+| Eluvya Piaulino    | https://github.com/ES2-UFPI/ChegaJa/commit/55d0e940e439e058a61d67292121eedd6f9a5510 | 
+| Jhoisnáyra Vitória |  | 
+| Rubem Eslley       |  | 
+
 ## Sprint Review
 
 ### Planejado
